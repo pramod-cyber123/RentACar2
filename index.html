@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX LUXE | Premium Rent a Car Dubai & Qatar</title>
+    
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Global Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { 400: '#dbbf84', 500: '#cca35c', 600: '#bd8e46', 900: '#664724', 950: '#402a15' },
+                        onyx: { 800: '#454545', 900: '#1a1a1a', 950: '#0a0a0a' }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        arabic: ['"Tajawal"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0a0a; }
+        ::-webkit-scrollbar-thumb { background: #cca35c; border-radius: 4px; }
+        .glass-premium { background: rgba(18, 18, 18, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(204, 163, 92, 0.15); }
+        .btn-shimmer { position: relative; overflow: hidden; }
+        .btn-shimmer::after { content: ''; position: absolute; top: -50%; left: -60%; width: 30%; height: 200%; background: rgba(255, 255, 255, 0.25); transform: rotate(30deg); transition: none; }
+        .btn-shimmer:hover::after { left: 150%; transition: all 0.7s ease-in-out; }
+        html[dir="rtl"] body { font-family: 'Tajawal', sans-serif !important; }
+        html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 { font-family: 'Tajawal', sans-serif !important; font-weight: 700; }
+        
+        /* Custom Radio Button Accent */
+        input[type="radio"] { accent-color: #cca35c; }
+    </style>
+</head>
+<body class="bg-onyx-950 text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- ================= GLOBAL HEADER ================= -->
+    <div class="bg-gradient-to-r from-gold-900 via-gold-700 to-gold-950 text-white py-2 px-4 text-center text-xs font-semibold tracking-widest uppercase">
+        <i class="fa-solid fa-crown mr-2"></i> VIP Delivery Direct to Dubai DXB & Doha Hamad Airports • 24/7 Concierge
+    </div>
+    <header class="sticky top-0 z-50 transition-all duration-300 w-full glass-premium border-b border-gold-900/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex flex-col items-start group">
+                <span class="font-serif text-2xl sm:text-3xl font-bold tracking-widest text-white group-hover:text-gold-400 transition-colors">APEX<span class="text-gold-500">LUXE</span></span>
+                <span class="text-[9px] uppercase tracking-[0.4em] text-gold-500/80 font-semibold -mt-1">Premium Rent a Car</span>
+            </a>
+            <nav class="hidden lg:flex items-center space-x-8">
+                <a href="index.html" class="text-sm font-medium tracking-wider uppercase text-white hover:text-gold-400 py-2 border-b-2 border-gold-500">Home</a>
+                <a href="fleet.html" class="text-sm font-medium tracking-wider uppercase text-gray-300 hover:text-gold-400 py-2 border-b-2 border-transparent hover:border-gold-500">Fleet</a>
+                <a href="services.html" class="text-sm font-medium tracking-wider uppercase text-gray-300 hover:text-gold-400 py-2 border-b-2 border-transparent hover:border-gold-500">Services</a>
+                <a href="experience.html" class="text-sm font-medium tracking-wider uppercase text-gray-300 hover:text-gold-400 py-2 border-b-2 border-transparent hover:border-gold-500">Why Us</a>
+                <a href="contact.html" class="text-sm font-medium tracking-wider uppercase text-gray-300 hover:text-gold-400 py-2 border-b-2 border-transparent hover:border-gold-500">Contact</a>
+            </nav>
+            <div class="hidden md:flex items-center space-x-6">
+                <!-- Translation Toggle -->
+                <div class="flex items-center gap-1 bg-onyx-900 rounded-full p-1 border border-gold-900/40">
+                    <button onclick="ApexLang.set('en')" id="lang-en" class="px-3 py-1 rounded-full text-xs font-bold transition-all bg-gold-500 text-black">EN</button>
+                    <button onclick="ApexLang.set('ar')" id="lang-ar" class="px-3 py-1 rounded-full text-xs font-bold transition-all text-gray-400 hover:text-white flex items-center gap-1"><img src="https://flagcdn.com/w20/qa.png" alt="Qatar" class="w-3 h-3 rounded-sm"> AR</button>
+                </div>
+                <a href="fleet.html" class="btn-shimmer bg-gradient-to-r from-gold-600 to-gold-700 text-black px-6 py-3 rounded-full text-xs font-bold uppercase tracking-widest shadow-lg">Reserve Now</a>
+            </div>
+        </div>
+    </header>
+    <!-- ==================================================================== -->
+
+    <main>
+        <section class="relative min-h-[92vh] flex items-center justify-center bg-black overflow-hidden pt-10">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=2070&auto=format&fit=crop" alt="Dubai" class="w-full h-full object-cover opacity-35 object-center transform scale-105">
+                <div class="absolute inset-0 bg-gradient-to-t from-onyx-950 to-transparent"></div>
+            </div>
+            
+            <div class="relative z-10 max-w-7xl mx-auto px-4 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <h1 class="font-serif text-5xl md:text-7xl font-bold leading-tight" data-translate="hero_title">
+                        Drive The Luxury Golden Roads <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-200 to-gold-600">Golden Roads</span>
+                    </h1>
+                </div>
+
+                <div class="lg:col-span-5">
+                    <div class="glass-premium rounded-2xl p-8 border border-gold-500/20 relative">
+                        <form action="booking.html" class="space-y-4">
+                            <!-- Trip Type -->
+                            <div class="flex gap-6 pb-2 border-b border-gold-900/30">
+                                <label class="trip-type-label flex items-center gap-2 text-sm text-white font-semibold cursor-pointer">
+                                    <input type="radio" name="trip_type" value="round" checked onchange="toggleTripType()"> Round Trip
+                                </label>
+                                <label class="trip-type-label flex items-center gap-2 text-sm text-gray-400 font-semibold cursor-pointer">
+                                    <input type="radio" name="trip_type" value="one_way" onchange="toggleTripType()"> One-Way
+                                </label>
+                            </div>
+
+                            <!-- Location Fields -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div id="pickup-wrapper" class="sm:col-span-2 transition-all duration-300">
+                                    <label class="block text-[10px] font-bold text-gold-400 uppercase mb-1.5">Pick-up Location</label>
+                                    <input type="text" placeholder="Enter city or area" class="w-full bg-onyx-900 border border-gold-900/40 text-white rounded-lg px-4 py-3 text-sm focus:ring-1 focus:ring-gold-500 outline-none">
+                                </div>
+                                <div id="dropoff-wrapper" class="hidden transition-all duration-300">
+                                    <label class="block text-[10px] font-bold text-gold-400 uppercase mb-1.5">Drop-off Location</label>
+                                    <input type="text" placeholder="Enter city or area" class="w-full bg-onyx-900 border border-gold-900/40 text-white rounded-lg px-4 py-3 text-sm focus:ring-1 focus:ring-gold-500 outline-none">
+                                </div>
+                            </div>
+
+                            <!-- Dates -->
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-[10px] font-bold text-gold-400 uppercase mb-1.5">Pick-up Date</label>
+                                    <input type="date" class="w-full bg-onyx-900 border border-gold-900/40 text-white rounded-lg px-3 py-2.5 text-xs focus:ring-1 focus:ring-gold-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-[10px] font-bold text-gold-400 uppercase mb-1.5">Drop-off Date</label>
+                                    <input type="date" class="w-full bg-onyx-900 border border-gold-900/40 text-white rounded-lg px-3 py-2.5 text-xs focus:ring-1 focus:ring-gold-500 outline-none">
+                                </div>
+                            </div>
+
+                            <!-- Service Preference -->
+                            <div class="pt-2">
+                                <label class="block text-[10px] font-bold text-gold-400 uppercase mb-2">Service Preference</label>
+                                <div class="flex gap-6">
+                                    <label class="service-label flex items-center gap-2 text-sm text-white font-semibold cursor-pointer"><input type="radio" name="service_type" value="self" checked onchange="updateServiceState()"> Self-Drive</label>
+                                    <label class="service-label flex items-center gap-2 text-sm text-gray-400 font-semibold cursor-pointer"><input type="radio" name="service_type" value="chauffeur" onchange="updateServiceState()"> Chauffeur</label>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full btn-shimmer bg-gradient-to-r from-gold-500 to-gold-700 text-black py-4 rounded-lg text-xs font-bold uppercase tracking-widest mt-4">Explore Rates</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- Dynamic Car Fleet Grid -->
+        <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-gold-500 text-xs font-bold uppercase tracking-[0.3em]">The Apex Collection</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-semibold mt-2 text-white">Signature Fleet Preview</h2>
+                <div class="h-[1px] w-16 bg-gold-500/50 mx-auto mt-6"></div>
+            </div>
+            
+            <!-- Fleet Grid Target -->
+            <div id="index-fleet-grid" class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-3"></div>
+            
+            <div class="text-center mt-12">
+                <a href="fleet.html" class="inline-block border border-gold-500 text-gold-500 hover:bg-gold-500 hover:text-black px-8 py-3 rounded-full text-xs font-bold uppercase tracking-widest transition-all">View All 40+ Supercars</a>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function toggleTripType() {
+            const isOneWay = document.querySelector('input[name="trip_type"]:checked').value === 'one_way';
+            const pickupWrapper = document.getElementById('pickup-wrapper');
+            const dropoffWrapper = document.getElementById('dropoff-wrapper');
+            
+            document.querySelectorAll('.trip-type-label').forEach(label => {
+                const radio = label.querySelector('input');
+                label.className = radio.checked ? "trip-type-label flex items-center gap-2 text-sm text-white font-semibold cursor-pointer" : "trip-type-label flex items-center gap-2 text-sm text-gray-400 font-semibold cursor-pointer";
+            });
+
+            if (isOneWay) {
+                pickupWrapper.classList.remove('sm:col-span-2');
+                dropoffWrapper.classList.remove('hidden');
+            } else {
+                pickupWrapper.classList.add('sm:col-span-2');
+                dropoffWrapper.classList.add('hidden');
+            }
+        }
+
+        function updateServiceState() {
+            document.querySelectorAll('.service-label').forEach(label => {
+                const radio = label.querySelector('input');
+                label.className = radio.checked ? "service-label flex items-center gap-2 text-sm text-white font-semibold cursor-pointer" : "service-label flex items-center gap-2 text-sm text-gray-400 font-semibold cursor-pointer";
+            });
+        }
+    </script>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const indexGrid = document.getElementById('index-fleet-grid');
+            
+            // 20 High-quality Unsplash luxury car image IDs
+            const carImageIds = [
+                 '1592198084033-aade902d1aae', '1520031441872-265e4ff70366', 
+                '1542282088-fe8426682b8f',  '1506744038136-46273834b3fb', 
+                '1617814076367-b759c7d7e738',                 '1605559424843-9e4c228bf1c2', '1566473965997-3de9c817e938', 
+                '1618843479313-40f8afb4b4d8'
+            ];
+
+            indexGrid.innerHTML = carImageIds.map(id => `
+                <div class="glass-premium rounded-lg overflow-hidden group cursor-pointer relative border border-gold-900/30 hover:border-gold-500/50 transition-colors">
+                    <img src="https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=400&q=80" 
+                         alt="Luxury Car" 
+                         loading="lazy" 
+                         class="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-700 ease-in-out">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="absolute bottom-2 left-3 right-3 flex justify-between items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-[9px] font-bold text-gold-400 uppercase tracking-wider">Available</span>
+                        <i class="fa-solid fa-arrow-right text-white text-[10px]"></i>
+                    </div>
+                </div>
+            `).join('');
+        });
+    </script>
+</body>
+</html>

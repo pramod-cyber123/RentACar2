@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX LUXE | Secure Checkout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config={theme:{extend:{colors:{gold:{400:'#dbbf84',500:'#cca35c',600:'#bd8e46',900:'#664724',950:'#402a15'},onyx:{800:'#454545',900:'#1a1a1a',950:'#0a0a0a'}},fontFamily:{sans:['"Plus Jakarta Sans"','sans-serif'],serif:['"Playfair Display"','serif'],arabic:['"Tajawal"','sans-serif']}}}}
+    </script>
+    <style>
+        ::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#0a0a0a}::-webkit-scrollbar-thumb{background:#cca35c;border-radius:4px}
+        .glass-premium{background:rgba(18,18,18,0.8);backdrop-filter:blur(12px);border:1px solid rgba(204,163,92,0.15)}
+        .btn-shimmer{position:relative;overflow:hidden}.btn-shimmer::after{content:'';position:absolute;top:-50%;left:-60%;width:30%;height:200%;background:rgba(255,255,255,0.25);transform:rotate(30deg);transition:none}.btn-shimmer:hover::after{left:150%;transition:all 0.7s ease-in-out}
+        html[dir="rtl"] body,html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{font-family:'Tajawal',sans-serif !important}
+    </style>
+</head>
+<body class="bg-onyx-950 text-white font-sans antialiased overflow-x-hidden flex flex-col min-h-screen">
+    <div class="bg-gradient-to-r from-gold-900 via-gold-700 to-gold-950 text-white py-2 px-4 text-center text-xs font-semibold tracking-widest uppercase"><i class="fa-solid fa-crown mr-2"></i> VIP Delivery Direct to Dubai DXB & Doha Hamad Airports • 24/7 Concierge</div>
+    <header class="sticky top-0 z-50 transition-all duration-300 w-full glass-premium border-b border-gold-900/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex flex-col items-start group">
+                <span class="font-serif text-2xl sm:text-3xl font-bold tracking-widest text-white group-hover:text-gold-400 transition-colors">APEX<span class="text-gold-500">LUXE</span></span>
+                <span class="text-[9px] uppercase tracking-[0.4em] text-gold-500/80 font-semibold -mt-1">Premium Rent a Car</span>
+            </a>
+            <nav class="hidden lg:flex items-center space-x-8">
+                <a href="index.html" class="text-sm font-medium tracking-wider uppercase text-gray-300 hover:text-gold-400 py-2 border-b-2 border-transparent hover:border-gold-500">Home</a>
+                <a href="fleet.html" class="text-sm font-medium tracking-wider uppercase text-gray-300 hover:text-gold-400 py-2 border-b-2 border-transparent hover:border-gold-500">Fleet</a>
+                <a href="services.html" class="text-sm font-medium tracking-wider uppercase text-gray-300 hover:text-gold-400 py-2 border-b-2 border-transparent hover:border-gold-500">Services</a>
+                <a href="experience.html" class="text-sm font-medium tracking-wider uppercase text-gray-300 hover:text-gold-400 py-2 border-b-2 border-transparent hover:border-gold-500">Why Us</a>
+                <a href="contact.html" class="text-sm font-medium tracking-wider uppercase text-gray-300 hover:text-gold-400 py-2 border-b-2 border-transparent hover:border-gold-500">Contact</a>
+            </nav>
+            <div class="hidden md:flex items-center space-x-6">
+                <div class="flex items-center gap-1 bg-onyx-900 rounded-full p-1 border border-gold-900/40">
+                    <button onclick="ApexLang.set('en')" id="lang-en" class="px-3 py-1 rounded-full text-xs font-bold transition-all bg-gold-500 text-black">EN</button>
+                    <button onclick="ApexLang.set('ar')" id="lang-ar" class="px-3 py-1 rounded-full text-xs font-bold transition-all text-gray-400 hover:text-white flex items-center gap-1"><img src="https://flagcdn.com/w20/qa.png" alt="Qatar" class="w-3 h-3 rounded-sm"> AR</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-24 flex-grow">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-4xl font-serif text-white mb-8 text-center">Secure VIP Checkout</h2>
+            <div class="glass-premium p-8 rounded-2xl border border-gold-500/30 shadow-2xl shadow-gold-900/20">
+                
+                <div class="flex justify-between items-center mb-12 border-b border-gray-800 pb-4 text-xs font-bold uppercase tracking-widest">
+                    <span id="indicator-1" class="text-gold-500"><i class="fa-solid fa-circle-check mr-2"></i>1. Details</span>
+                    <span id="indicator-2" class="text-gray-500">2. Confirmation</span>
+                </div>
+                
+                <form id="checkout-form" class="space-y-8" onsubmit="event.preventDefault();">
+                    
+                    <!-- STEP 1: Details -->
+                    <div id="step-1" class="block transition-all duration-300">
+                        <h3 class="text-white text-lg font-serif mb-4">Primary Driver Information</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                            <div>
+                                <label class="block text-[10px] font-bold text-gray-400 uppercase mb-2">Full Name</label>
+                                <input type="text" class="w-full bg-onyx-900 border border-gold-900/30 p-4 rounded text-white focus:ring-1 focus:ring-gold-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-[10px] font-bold text-gray-400 uppercase mb-2">Contact Number (WhatsApp)</label>
+                                <input type="tel" class="w-full bg-onyx-900 border border-gold-900/30 p-4 rounded text-white focus:ring-1 focus:ring-gold-500 outline-none">
+                            </div>
+                        </div>
+                        <button type="button" onclick="goToStep(2)" class="w-full btn-shimmer bg-gold-500 text-black font-bold py-4 rounded uppercase tracking-widest hover:bg-gold-400 transition-all">Confirm Booking</button>
+                    </div>
+
+                    <!-- STEP 2: Confirmation -->
+                    <div id="step-2" class="hidden text-center py-10 transition-all duration-300">
+                        <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-green-500/10 mb-6 border border-green-500/20">
+                            <i class="fa-solid fa-check text-4xl text-green-500"></i>
+                        </div>
+                        <h3 class="text-white text-3xl font-serif mb-2">Booking Confirmed</h3>
+                        <p class="text-gray-400 mb-8 max-w-md mx-auto">Your booking reference is <strong class="text-gold-500 tracking-wider">#APX-8829</strong>. Our concierge team will contact you shortly.</p>
+                        <a href="index.html" class="inline-block border border-gold-500 text-gold-500 hover:bg-gold-500 hover:text-black px-8 py-3 rounded-full text-xs font-bold uppercase tracking-widest transition-all">Return to Home</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black border-t border-gold-900/20 pt-16 pb-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 border-b border-gray-900 pb-12 mb-8">
+            <div><span class="font-serif text-2xl font-bold text-white">APEX<span class="text-gold-500">LUXE</span></span><p class="text-gray-500 text-sm mt-4">The premier luxury mobility provider.</p></div>
+            <div><h4 class="text-gold-500 text-xs font-bold uppercase mb-4">Explore</h4><ul class="space-y-2 text-sm text-gray-400"><li><a href="fleet.html" class="hover:text-gold-400">The Collection</a></li></ul></div>
+            <div><h4 class="text-gold-500 text-xs font-bold uppercase mb-4">Locations</h4><ul class="space-y-2 text-sm text-gray-400"><li><a href="locations.html" class="hover:text-gold-400">Dubai Marina</a></li></ul></div>
+            <div><h4 class="text-gold-500 text-xs font-bold uppercase mb-4">Support</h4><ul class="space-y-2 text-sm text-gray-400"><li><a href="faq.html" class="hover:text-gold-400">FAQs</a></li></ul></div>
+        </div>
+    </footer>
+
+    <script>
+        function goToStep(step) {
+            document.getElementById('step-1').classList.toggle('hidden', step === 2);
+            document.getElementById('step-2').classList.toggle('hidden', step === 1);
+            
+            const ind1 = document.getElementById('indicator-1');
+            const ind2 = document.getElementById('indicator-2');
+            
+            if (step === 2) {
+                ind1.className = "text-gray-500";
+                ind2.className = "text-gold-500";
+                ind2.innerHTML = '<i class="fa-solid fa-circle-check mr-2"></i>2. Confirmation';
+            }
+        }
+        const ApexLang = {
+            set: function(lang) {
+                document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+            }
+        };
+    </script>
+</body>
+</html>
